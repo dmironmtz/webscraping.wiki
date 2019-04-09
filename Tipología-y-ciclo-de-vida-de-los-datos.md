@@ -1,5 +1,5 @@
 # Práctica 1
 
 Miembros del equipo:
-* ALFONSO PALAZÓN GOLZALEZ
+* ALFONSO PALAZÓN GONZALEZ
 * DANIEL MIRÓN MARTÍNEZ
